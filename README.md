@@ -30,7 +30,7 @@ Add the crate to your project:
 
 ```toml
 [dependencies]
-phial = { path = "../vial" }
+phial = { path = "../vial" } // This is for my local development environment, the dependency will be added automatically when you add it 
 ```
 
 Create a simple app:
