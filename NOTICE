@@ -1,0 +1,16 @@
+Phial is a Rust micro-framework inspired by Bottle.py.
+
+Original Bottle.py project:
+
+- Project: bottlepy/bottle
+- Maintainer: Marcel Hellkamp
+- Copyright: Copyright (c) 2009-2025, Marcel Hellkamp.
+- License: MIT License
+
+This project is an independent Rust reimplementation inspired by the Bottle design and developer experience. It is not an official Bottle.py project and is not affiliated with the Bottle maintainers or the bottlepy organization.
+
+Phial project authorship and copyright:
+
+- Copyright (c) 2026, Adjei Prince.
+
+The Bottle.py source code and its original licensing terms remain the property of the original Bottle authors and contributors. This Rust port preserves attribution and includes the MIT license for compliance and clarity.

@@ -1,0 +1,22 @@
+[package]
+name = "phial"
+version = "0.1.1"
+edition = "2021"
+description = "A lightweight Bottle-inspired Rust micro-framework"
+license = "MIT"
+repository = "https://github.com/Tazorx7/phial"
+readme = "README.md"
+authors = ["Adjei Prince tazorprince@gmail.com"]
+keywords = ["web", "framework", "micro-framework", "http", "routing"]
+categories = ["web-programming::http-server", "web-programming::http-client"]
+
+[dependencies]
+regex = "1"
+serde_json = "1"
+chrono = "0.4"
+url = "2"
+http = "1"
+
+[lib]
+name = "phial"
+path = "src/lib.rs"
