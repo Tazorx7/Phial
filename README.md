@@ -1,7 +1,7 @@
 # Phial
 
 <p align="center">
-  <img src="./logo.jpg" alt="Phial logo" width="180" />
+  <img src="./logo.jpg" alt="Phial logo" width="240" />
 </p>
 
 Phial is a lightweight Rust micro-framework inspired by Bottle.py, the Python web framework originally created by Marcel Hellkamp and the Bottle contributors.
