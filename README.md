@@ -1,5 +1,7 @@
 # Phial
 
+[![CI](https://github.com/Tazorx7/Phial/actions/workflows/ci.yml/badge.svg)](https://github.com/Tazorx7/Phial/actions/workflows/ci.yml)
+
 <p align="center">
   <img src="./logo.jpg" alt="Phial logo" width="240" />
 </p>
@@ -10,7 +12,7 @@ It preserves the compact, friendly style of Bottle while adapting the design to 
 
 ## Why Phial exists
 
-Bottle.py is famous for being small, readable, and easy to build prototypes with. Phial keeps that spirit in Rust, with a single-file library design and an API centered on `Phial::new()` and route registration.
+Bottle.py is famous for being small, readable, and easy to build prototypes with. Phial keeps that spirit in Rust, with a single-file library design and an API centered on `Phial::new()` and route handlers.
 
 ## Features
 
@@ -26,14 +28,25 @@ Bottle.py is famous for being small, readable, and easy to build prototypes with
 
 ## Quick start
 
-Add the crate to your project:
+A minimal quickstart (copy-paste):
+
+1) Create a new app using cargo and add Phial as a dependency:
+
+```bash
+cargo new myapp --bin
+cd myapp
+# Add this to Cargo.toml under [dependencies]
+# phial = "0.1.1"
+```
+
+If this repository is not published to crates.io yet, you can depend on the git repo instead:
 
 ```toml
 [dependencies]
-phial = { path = "../vial" } // This is for my local development environment, the dependency will be added automatically when you add it 
+phial = { git = "https://github.com/Tazorx7/phial", branch = "master" }
 ```
 
-Create a simple app:
+2) Add a minimal example in src/main.rs (or copy the example below):
 
 ```rust
 use std::collections::HashMap;
@@ -55,7 +68,12 @@ fn main() {
 }
 ```
 
-The older `Bottle::new()` constructor still works as a compatibility alias, but `Phial` is the primary namespace for developers.
+3) Build and run:
+
+```bash
+cargo build
+cargo run
+```
 
 ## Project layout
 
@@ -124,7 +142,7 @@ The original Bottle.py project remains under the MIT License and is credited as 
 > Copyright (c) 2009-2025, Marcel Hellkamp.
 > All rights reserved.
 
-This Phial project is an independent Rust implementation inspired by Bottle, and it is not an official Bottle.py release or maintainer project. The Phial project copyright is shown in [LICENSE](LICENSE) as Copyright (c) 2026, Phial contributors.
+This Phial project is an independent Rust implementation inspired by Bottle, and it is not an official Bottle.py release or maintainer project. The Phial project copyright is shown in [LICENSE](LICENSE).
 
 ## Changelog
 
@@ -144,6 +162,10 @@ Original Bottle authorship and copyright remain with the Bottle project maintain
 ## Contributing
 
 Contributions are welcome. Please keep the code small, readable, and faithful to the Bottle-inspired design principles.
+
+- Run tests locally: `cargo test`
+- Keep code formatted: `cargo fmt`
+- Follow Rust idioms and add tests for new behavior
 
 ## License
 
