@@ -8,6 +8,13 @@ All notable changes to Phial will be documented in this file.
 - Naming alignment to the preferred `Phial` namespace
 - Continued MIT attribution and compliance notes for Bottle-derived design inspiration
 
+## [0.1.2] - 2026-12-07
+
+### Changed
+
+- Removed the unused `chrono` and `url` dependencies
+- Updated `serde_json` to a patched version
+
 ## [0.1.1] - 2026-08-29
 
 ### Fixed
